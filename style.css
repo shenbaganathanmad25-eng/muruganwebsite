@@ -1,0 +1,267 @@
+
+    .page{
+        background-image:url("image2.jpg");
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+        width:"100%";
+        height:100vh;
+    }
+    .page h1{
+        color:#ffff;
+        background:lightgreen;
+        padding:1px 1px;
+        text-align: center;
+        font-size: 100px;
+        font-family:Brush Script mt;
+    }
+    nav ul{
+        list-style: none;
+        display:flex;
+        justify-content: center;
+        gap:30px;
+        font-size: 20px;
+        padding:0;
+    }
+    .page >p{
+        color:red;
+        font-style:italic;
+        font-size: 100px;
+        text-align: center;
+    }
+    .page1{
+        background-color: tan;
+    }
+    .page1 h1{
+        margin:0;
+        color:red;
+        font-family:pacifico;
+        font-size: 60px;
+        font-style:italic;
+        padding: 20px 20px;
+        text-align: center;
+        background-color: tan;
+    }
+    .page1 >p{
+        margin:0;
+        background-color:tan;
+        border-style:solid ;
+        text-indent: 60px;
+        text-align: left;
+        font-style:italic;
+        font-size: 20px;
+    }
+    .box{
+        background-image:url(bkimage.jpg);
+        display:inline;
+        padding:10%;
+        display:flex;
+        text-align:center;
+        justify-content: top;
+        gap: 25px;
+        transition: 0.6s;
+    }
+    .box1{
+        border-color:#000;
+        border-style: solid;
+        border-width: 4px;
+        border-radius: 15px;
+        width: 300px;
+        padding: 50px;
+        background-color: yellowgreen;
+    }
+    .box1:hover{
+        transform:scale(1.1);
+        cursor:pointer;
+   }
+    .box2{
+        border-color:#000;
+        border-style: solid;
+        border-width: 4px;
+        border-radius: 15px;
+        width: 300px;
+        padding: 50px;
+        background-color: lightgrey;
+    }
+    .box2:hover{
+        transform:scale(1.1);
+        cursor:pointer;
+    }
+    .box3{
+       border-color:#000;
+        border-style: solid;
+        border-width: 4px;
+        border-radius: 15px;
+        width: 300px;
+        padding: 50px;
+        background-color: lightsalmon; 
+    }
+    .box3:hover{
+        transform:scale(1.1);
+        cursor:pointer;
+    }
+    .box1 h1{
+        color: #000;;
+        font-style:italic;
+        font-size:25px;
+    }
+    .box2 h1{
+        color: #000;;
+        font-style:italic;
+        font-size:25px;
+    }
+    .box3 h1{
+        color:#000;
+        font-style:italic;
+        font-size:25px;
+    }
+    .box1 >p{
+        color: #000;;
+        font-style:italic;
+        font-size: 15px;
+        text-align: center;
+    }
+    .box2 >p{
+        color: #000;;
+        font-style:italic;
+        font-size: 15px;
+        text-align: center;
+    }
+    .box3 >p{
+        color: #000;;
+        font-style:italic;
+        font-size: 15px;
+        text-align: center;
+    }
+    .img{
+        background-image:url(bimage1.jpg);
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+        width:"100%";
+        height:100vh;
+        margin:0px;
+    }
+    .pk h1{
+        margin:0px;
+        color:mediumblue;
+        font-style:italic;
+        font-family: magento;
+        padding: 20px 20px;
+        text-align: center;
+    }
+    .it{
+        display:inline;
+        padding:10%;
+        display:flex;
+        text-align:center;
+        justify-content: top;
+        gap: 25px;
+    } 
+    .it1{
+        border-color:#000;
+        border-style: solid;
+        border-width: 4px;
+        border-radius: 15px;
+        width: 300px;
+        padding: 50px;
+        background-color:mediumaquamarine;
+    }
+    .it1:hover{
+        transform:scale(1.1);
+        cursor:pointer;
+    }
+    .it2{
+       border-color:#000;
+        border-style: solid;
+        border-width: 4px;
+        border-radius: 15px;
+        width: 300px;
+        padding: 50px;
+        background-color:mediumseagreen;
+    } 
+    .it2:hover{
+        transform:scale(1.1);
+        cursor:pointer;
+    }
+    .it3{
+        border-color:#000;
+        border-style: solid;
+        border-width: 4px;
+        border-radius: 15px;
+        width: 300px;
+        padding: 50px;
+        background-color:lightslategray;
+    }
+    .it3:hover{
+        transform:scale(1.1);
+        cursor:pointer;
+    }
+    .it1 h1{
+        color: #000;;
+        font-style:italic;
+        font-size:25px;
+    }
+    .it2 h1{
+        color: #000;;
+        font-style:italic;
+        font-size:25px;
+    }
+    .it3 h1{
+        color:#000;
+        font-style:italic;
+        font-size:25px;
+    }
+    .it1 ul{
+        list-style: none;
+    }
+    .it2 ul{
+        list-style: none;
+    }
+    .it3 ul{
+        list-style: none;
+    }
+    .it1 ul li{
+        color:red;
+        font-size:25px;
+        font-weight: 100;
+    }
+    .it2 ul li{
+        color:red;
+        font-size:25px;
+        font-weight: 100;
+    }
+    .it3 ul li{
+        color:red;
+        font-size:25px;
+        font-weight: 100;
+    }
+    .it1 >p{
+        color:black;
+        font-size: 25px;
+        font-style:oblique;
+    }
+    .it2 >p{
+        color:#000;
+        font-size: 25px;
+        font-style:italic;
+    }
+    .it3 >p{
+        color:#000;
+        font-size: 25px;
+        font-style:italic;
+    }
+    .ct{
+        background-color:aqua;
+        text-align: center;
+    }
+    .ct h1{
+        margin:0px;
+        font-size: 25px;
+        font-style:oblique;
+    }
+    .ct >p{
+        font-style: italic;
+    }
+
+
